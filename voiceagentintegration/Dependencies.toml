@@ -5,7 +5,7 @@
 
 [ballerina]
 dependencies-toml-version = "2"
-distribution-version = "2201.14.1"
+distribution-version = "2201.14.2"
 
 [[package]]
 org = "ballerina"
@@ -69,7 +69,7 @@ dependencies = [
 [[package]]
 org = "ballerina"
 name = "constraint"
-version = "1.7.2"
+version = "1.7.3"
 dependencies = [
 	{org = "ballerina", name = "jballerina.java"}
 ]
@@ -123,7 +123,7 @@ dependencies = [
 [[package]]
 org = "ballerina"
 name = "http"
-version = "2.18.1"
+version = "2.18.2"
 dependencies = [
 	{org = "ballerina", name = "auth"},
 	{org = "ballerina", name = "cache"},
@@ -326,6 +326,21 @@ dependencies = [
 
 [[package]]
 org = "ballerina"
+name = "otel"
+version = "1.0.0"
+dependencies = [
+	{org = "ballerina", name = "io"},
+	{org = "ballerina", name = "jballerina.java"},
+	{org = "ballerina", name = "log"},
+	{org = "ballerina", name = "observe"},
+	{org = "ballerina", name = "task"}
+]
+modules = [
+	{org = "ballerina", packageName = "otel", moduleName = "otel"}
+]
+
+[[package]]
+org = "ballerina"
 name = "random"
 version = "1.7.2"
 dependencies = [
@@ -336,10 +351,11 @@ dependencies = [
 [[package]]
 org = "ballerina"
 name = "task"
-version = "2.7.0"
+version = "2.11.4"
 dependencies = [
 	{org = "ballerina", name = "jballerina.java"},
-	{org = "ballerina", name = "time"}
+	{org = "ballerina", name = "time"},
+	{org = "ballerina", name = "uuid"}
 ]
 
 [[package]]
@@ -397,6 +413,9 @@ dependencies = [
 	{org = "ballerina", name = "jballerina.java"},
 	{org = "ballerina", name = "observe"}
 ]
+modules = [
+	{org = "ballerinai", packageName = "observe", moduleName = "observe"}
+]
 
 [[package]]
 org = "ballerinax"
@@ -433,6 +452,21 @@ dependencies = [
 ]
 modules = [
 	{org = "ballerinax", packageName = "ai.wso2.integration", moduleName = "ai.wso2.integration"}
+]
+
+[[package]]
+org = "ballerinax"
+name = "amp"
+version = "1.2.1"
+dependencies = [
+	{org = "ballerina", name = "data.jsondata"},
+	{org = "ballerina", name = "http"},
+	{org = "ballerina", name = "io"},
+	{org = "ballerina", name = "jballerina.java"},
+	{org = "ballerina", name = "observe"}
+]
+modules = [
+	{org = "ballerinax", packageName = "amp", moduleName = "amp"}
 ]
 
 [[package]]
@@ -481,8 +515,11 @@ version = "0.1.0"
 dependencies = [
 	{org = "ballerina", name = "ai"},
 	{org = "ballerina", name = "http"},
+	{org = "ballerina", name = "otel"},
+	{org = "ballerinai", name = "observe"},
 	{org = "ballerinax", name = "ai.openai"},
-	{org = "ballerinax", name = "ai.wso2.integration"}
+	{org = "ballerinax", name = "ai.wso2.integration"},
+	{org = "ballerinax", name = "amp"}
 ]
 modules = [
 	{org = "vinoth", packageName = "voiceagentintegration", moduleName = "voiceagentintegration"}
